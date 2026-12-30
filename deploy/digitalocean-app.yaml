@@ -1,11 +1,11 @@
-name: suk-chanthea-profile
+name: portfolio
 region: sgp
 services:
   - name: portfolio
     image:
       registry_type: DOCKER_HUB
-      registry: YOUR_DOCKERHUB_USERNAME
-      repository: suk-chanthea-profile
+      registry: docker.io
+      repository: portfolio
       tag: latest
     http_port: 8080
     instance_count: 1
