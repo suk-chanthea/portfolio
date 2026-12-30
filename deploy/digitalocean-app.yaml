@@ -1,0 +1,12 @@
+name: suk-chanthea-profile
+region: sgp
+services:
+  - name: portfolio
+    image:
+      registry_type: DOCKER_HUB
+      registry: YOUR_DOCKERHUB_USERNAME
+      repository: suk-chanthea-profile
+      tag: latest
+    http_port: 8080
+    instance_count: 1
+    instance_size_slug: basic-xxs
