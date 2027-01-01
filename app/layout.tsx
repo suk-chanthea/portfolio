@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
+import { siteConfig } from "@/config/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Suk Chanthea — Full-Stack Developer",
-  description:
-    "Portfolio of Suk Chanthea, a full-stack developer in Phnom Penh building useful web applications and reliable backend systems.",
+  title: siteConfig.title,
+  description: siteConfig.description,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

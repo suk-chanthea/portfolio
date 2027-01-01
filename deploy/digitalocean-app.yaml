@@ -4,8 +4,10 @@ services:
   - name: portfolio
     image:
       registry_type: DOCKER_HUB
-      registry: docker.io
-      repository: sukchanthea/portfolio
+      # For Docker Hub, "registry" is your Docker Hub username and
+      # "repository" is the image name (without the username).
+      registry: sukchanthea
+      repository: portfolio
       tag: latest
     http_port: 8080
     instance_count: 1
