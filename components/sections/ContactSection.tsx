@@ -13,7 +13,6 @@ export function ContactSection() {
         </a>
         <div className="contact-decoration" aria-hidden="true">
           {siteConfig.initials}
-          <span>.</span>
         </div>
       </div>
     </section>
